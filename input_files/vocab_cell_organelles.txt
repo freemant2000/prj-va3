@@ -1,0 +1,29 @@
+[Cell organelles]
+nucleus
+	n,細胞核
+nucleolus
+	n,核仁
+cell membrane
+	n phr,細胞膜
+mitochondrion
+	n,線粒體:mitochondria
+ribosome
+	n,核糖體
+endoplasmic reticulum
+	n phr,內質網
+ER
+	n phr,內質網（縮寫）
+rough endoplasmic reticulum
+	n phr,粗糙內質網
+rough ER
+	n phr,粗糙內質網（縮寫）
+smooth endoplasmic reticulum
+	n phr,光滑內質網
+smooth ER
+	n phr,光滑內質網（縮寫）
+lysosome
+	n,溶酶體
+golgi body
+	n phr,哥基體
+
+
