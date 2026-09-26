@@ -1,0 +1,191 @@
+[Common verbs]
+ask
+	v,詢問  
+add
+	v,加  
+try
+	v,嘗試  
+turn
+	v,轉向
+	v,變成（快）
+use
+	v,使用  
+visit
+	v,探訪  
+wait	
+	v,等待  
+close
+	v,關閉  
+dance	
+	v,跳舞  
+walk
+	v,走路
+watch
+	v,觀看  
+dress
+	v,穿衣  
+enjoy
+	v,享受  
+finish
+	v,完成、完結
+help
+	v,幫助  
+jump
+	v,跳  
+love
+	v,愛  
+move
+	v,移動、搬運  
+need
+	v,需要  
+like
+	v,喜歡  
+look
+	v,望  
+open
+	v,打開、開啟  
+change
+	v,改變  
+play
+	v,玩（遊戲或運動）
+	v,彈奏（音樂等）
+        v,扮演
+return
+	v,回來  
+save
+	v,儲存  
+work
+	v,工作  
+remember
+	v,記得  
+decide
+	v,決定  
+hope
+	v,希望  
+seem
+	v,似乎  
+call
+	v,致電  
+clean
+	v,清潔  
+start
+	v,開始  
+test
+	v,測試、測驗  
+thank
+	v,感謝  
+stay
+	v,停留  
+stop
+	v,停止  
+study
+	v,學習（做題等）  
+talk
+	v,談話  
+follow
+	v,跟隨  
+protect
+	v,保護  
+collect
+	v,收集  
+mark
+	v,做上記號  
+push
+	v,推  
+allow
+	v,允許  
+create
+	v,創造、創立、創建
+answer
+	v,回答  
+solve
+	v,解決  
+paint
+	v,涂上（油漆或顏料）
+share
+	v,分享  
+prepare
+	v,準備  
+listen
+	v,聆聽  
+repair
+	v,修理  
+question
+	v,質疑  
+smile
+	v,微笑  
+order
+	v,落訂 
+explain
+	v,解釋  
+consider
+	v,考慮  
+introduce
+	v,介紹  
+select
+	v,選擇  
+manage
+	v,管理  
+accept
+	v,接受  
+produce
+	v,產生、生產  
+search
+	v,搜尋  
+complete
+	v,完成、使完整  
+continue
+	v,繼續  
+present
+	v,展示（通過講解） 
+divide
+	v,分割  
+worry
+	v,（使）擔心  
+wish
+	v,希望（不現實的）、希望（正式）
+receive
+	v,收到  
+point
+	v,指著  
+accept
+	v,接受  
+develop
+	v,發展、開發
+realise
+	v,意識到
+discuss
+	v,討論  
+miss
+	v,錯過、打不中
+improve
+	v,改善  
+respond
+	v,作回應  
+encourage
+	v,鼓勵  
+recognise
+	v,認得  
+establish
+	v,建立  
+adjust
+	v,調整  
+announce
+	v,宣佈  
+suggest
+	v,建議  
+appreciate
+	v,感激
+	v,欣賞  
+contribute
+        v,作貢獻
+        v,有份導致
+conclude
+	v,結論  
+participate
+	v,參與（投入地） 
+demonstrate
+	v,（用行動或實物）展示出
+sign
+	v,簽署 
+

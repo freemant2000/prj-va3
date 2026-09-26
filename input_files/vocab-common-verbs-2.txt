@@ -1,0 +1,38 @@
+[Common verbs-2]
+want
+	v,想要  
+live
+	v,生活  
+die
+	v,死  
+reach
+	v,（努力後）到達  
+kill
+	v,殺死 
+provide
+	v,提供  
+include
+	v,包括  
+offer
+	v,提議（給予） 
+appear
+	v,出現  
+serve
+	v,服務  
+expect
+	v,預期  
+remain
+	v,停留、依然是
+raise
+        v,養
+        v,舉起、提高
+pass
+        v,通過、合格
+        v,經過
+require
+	v,（按邏輯或規定）需要、要求  
+report
+	v,報告  
+pull
+	v,拉  
+

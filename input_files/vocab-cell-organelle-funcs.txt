@@ -1,0 +1,36 @@
+[Cell organelle functions]
+protein
+	n,蛋白質
+synthesise
+	v,合成
+lipid
+	n,脂質
+enzyme
+	n,酶
+catalyst
+	n,催化劑
+speed up
+	v phr,加速
+selective
+	adj,選擇性的
+selective permeability
+	n,選擇性的穿透性
+selectively permeable
+	adj phr,選擇性可穿透的
+energy
+	n,能量
+chemical reaction
+	n phr,化學反應
+fold
+	v,摺
+break down
+	v phr,分解
+waste
+	n,廢品、廢物
+recycle
+	v,循環再造
+package
+	v,打包
+transportation
+	n,運輸
+

@@ -1,0 +1,138 @@
+[Nike L2]
+labour
+	n,勞動力
+material
+	n,物料、材料
+transportation
+	n,運輸
+in large numbers
+	adv phr,大量地
+annual=>3678
+	adj,年度的、全年的
+security=>2859
+	n,保安
+	n,保安人員（總稱）
+guard
+	v,守衞
+	n,守衞
+bring in
+	v phr,引入、請來
+frustrate
+	v,使沮喪
+frustrated
+	adj,沮喪的
+problem-solver
+	n phr,問題解決者
+charge
+	v,收費
+	n,收費
+	v,起訴
+charge $1 for xx
+	v phr,為了xx而收取$1
+up to
+	prep phr,高達
+border
+	n,邊界
+rural
+	adj,農村的
+fancy
+	adj,花巧的
+presentation
+	n,簡報
+strict
+	adj,嚴格的
+technician
+	n,技術員
+remind
+	v,提醒、使想起
+require
+	v,（按邏輯或規定）需要、要求
+effort
+	n,努力
+angle
+	n,角
+strategy
+	n,策略
+creative
+	adj,有創意的
+rule
+	n,規則
+income
+	n,（賺到的錢）收入
+hire
+	v,聘請
+worth
+	adj,值得（某物）的
+worth it
+	adj phr,值得原先的投入的
+employee
+	n,僱員
+solve
+	v,解決
+in addition
+	adv phr,除此之外（也...）
+solution
+	n,解決方案
+factory
+	n,工廠
+take into account
+	v phr,考慮到
+African
+	adj,非洲的
+worker
+	n,工人、工作者
+village
+	n,村莊
+expensive
+	adj,昂貴的
+fix
+	v,修理
+thinker
+	n,擅於思考者
+steal, stole, stolen
+	v,偷
+stolen
+	adj,被偷來的
+country
+	n,國家
+shoe
+	n,鞋
+problem
+	n,難題
+poor
+	adj,貧窮的
+	adj,可憐的
+wear, wore, worn
+	v,穿著
+family
+	n,家庭
+left
+	n,左邊
+right
+	n,右邊
+company
+	n,公司
+thousand
+	n,千
+million
+	n,百萬
+across
+	prep,橫過
+way
+	n,方式
+	n,道路、路向
+send, sent, sent
+	v,發送
+idea
+	n,想法
+afford
+	v,夠錢買
+	v,有條件做
+shortly
+	adv,不久
+it turns out that=>4103
+	c,最終發現
+change 
+	v,改變
+	n,改變
+
