@@ -1,0 +1,110 @@
+[Egyptian strike-1 L2]
+ancient
+	adj,古代的
+village
+	n,村莊
+valley
+	n,山谷
+family
+	n,家庭
+	n,家人
+form
+	n,方式、形式
+reach
+	v,（努力後）到達
+tomb
+	n,墓穴
+worker
+	n,工人、工作者
+construct
+	v,構造、建造
+barn
+	n,谷倉
+expensive
+	adj,昂貴的
+decorate
+	v,裝飾
+mainly
+	adv,主要地
+government
+	n,政府
+Egypt
+	n,埃及
+skilled
+	adj,有技能的
+grain
+	n,穀物
+area
+	n,地區
+consist of xx
+	v phr,由xx組成
+responsible
+	adj,負責任的
+	adj,有責任的
+responsible for xx
+	adj phr,對xx負有責任的
+official=>3450
+	n,官員
+	adj,官方的、正式的
+beer
+	n,啤酒
+education
+	n,教育
+during
+	prep,在...期間
+period=>4192
+	n,期間、時期
+minister
+	n,大臣、部長
+labour=>3082
+	n,勞動力
+	n,勞動
+flour
+	n,麵粉
+wheat
+	n,小麥
+elsewhere
+	adv,別的地方
+employ
+	v,僱用
+prime
+	adj,首要的
+interest
+	n,興趣
+	v,使有興趣
+has difficulty doing xx
+	v phr,做xx有困難
+pay, paid, paid
+	v,支付
+pay for xx
+	v phr,付款買xx
+prime minister
+	n phr,首相
+authorise
+	v,授權
+war
+	n,戰爭
+bitter
+	adj,苦的
+payment=>2895
+	n,支付
+	n,（付出）款項
+include
+	v,包括
+well-paid
+	adj phr,被好好地支付的
+barley
+	n,大麥
+shortage
+	n,短缺
+meant for xx
+	v phr,為xx而設
+lead to
+	v phr,導致
+due to
+	prep phr,因為
+turn xx into yy
+	v phr,將xx變成yy
+more and more
+	adv phr,越來越
+
