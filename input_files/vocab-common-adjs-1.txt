@@ -1,0 +1,196 @@
+[Common adjs-1]
+good
+	adj,好的
+new
+	adj,新的
+long
+	adj,長的
+great
+	adj,偉大的
+little
+	adj,（年齡或可愛）細小的
+own
+	adj,自己的
+old
+	adj,老的
+right
+	adj,正確的
+big
+	adj,大的
+high
+	adj,高的（離地面）
+different
+	adj,不同的
+small
+	adj,（體積）小的
+large
+	adj,大的
+early
+	adj,早的、早期的
+young
+	adj,年輕的
+important
+	adj,重要的
+public
+	adj,公共的、公眾的、公立的
+bad
+	adj,壞的
+same
+	adj,相同的
+able
+	adj,能夠的
+human
+	adj,人類的
+local
+	adj,本地的
+late
+	adj,遲的
+hard
+	adj,困難的
+	adj,硬的
+major
+	adj,主要的
+better
+	adj,更好的
+simple
+	adj,簡單的
+clear
+	adj,清楚的
+whole
+	adj,整個的
+free
+	adj,自由的
+low
+	adj,低的
+common
+	adj,常見的
+	adj,共同的
+special
+	adj,特別的
+strong
+	adj,強的、強壯的
+easy
+	adj,容易的
+heavy
+	adj,重的
+rich
+	adj,富有的
+poor
+	adj,貧窮的
+beautiful
+	adj,漂亮的
+	adj,美妙的
+quick
+	adj,快的（時間短）
+serious
+	      adj,嚴重的
+        adj,嚴肅的、認真的
+safe
+	adj,安全的
+hot
+	adj,熱的
+cold
+	adj,冷的
+interesting
+	adj,有趣的
+funny
+	adj,好笑的
+busy
+	adj,忙碌的
+clear
+	adj,清楚的
+bright
+	adj,明亮的
+dark
+	adj,黑暗的
+soft
+	adj,柔軟的
+sharp
+       adj,尖的
+weak
+	adj,虛弱的
+deep
+	adj,深的
+shallow
+	adj,淺的
+sweet
+	adj,甜的
+bitter
+	adj,苦的
+sour
+	adj,有酸味的
+fresh
+	adj,新鮮的
+dry
+	adj,乾的
+wet
+	adj,濕的
+clean
+	adj,清潔的
+dirty
+	adj,骯髒的
+loud
+	adj,大聲的、嘈吵的
+quiet
+	adj,安靜的
+careful
+	adj,小心的
+careless
+	adj,粗心的
+friendly
+	adj,友善的
+rude
+	adj,粗魯的
+polite
+	adj,有禮貌的
+honest
+	adj,誠實的
+dishonest
+	adj,不誠實的
+helpful
+	adj,有幫助的
+useless
+	adj,無用的
+lovely
+	adj,可愛的
+terrible
+	adj,可怕的
+exciting
+	adj,刺激的、令人興奮的
+boring
+	adj,（令人覺得）悶的
+rich
+	adj,富有的
+poor
+	adj,貧窮的
+creative
+	adj,有創意的
+lazy
+	adj,懶惰的
+active
+	adj,活躍的
+healthy
+	adj,健康的
+sick
+	adj,生病的
+weak
+	adj,虛弱的
+strong
+	adj,強的、強壯的
+peaceful
+	adj,和平的
+chaotic
+	adj,混亂的
+traditional
+	adj,傳統的
+modern
+	adj,現代的
+unique
+	adj,唯一的、獨特的
+ordinary
+	adj,普通的
+valuable
+	adj,有價值的
+precious
+	adj,寶貴的
+
